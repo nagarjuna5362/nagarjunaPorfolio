@@ -1,0 +1,26 @@
+{
+  "name": "arjun-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio of Parvatha Nagarjuna Reddy - Full Stack Developer & Blockchain Enthusiast",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed'",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "blockchain",
+    "full-stack",
+    "react",
+    "nodejs"
+  ],
+  "author": "Parvatha Nagarjuna Reddy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nagarjuna5362/portfolio"
+  }
+}
